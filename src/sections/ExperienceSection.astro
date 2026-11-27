@@ -1,0 +1,115 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { useTranslations } from '../i18n/utils'
+import { getImpactStats } from '../data/impact'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const t = useTranslations(lang)
+const stats = getImpactStats(lang)
+
+const parsedStats = stats.map(stat => {
+  const numeric = parseInt(stat.value.replace(/[^0-9]/g, ''), 10)
+  const prefix = stat.value.startsWith('+') ? '+' : ''
+  return { ...stat, target: numeric, prefix }
+})
+
+const icons = ['workspace_premium', 'recycling', 'factory', 'location_on']
+const iconColors = ['text-secondary', 'text-primary', 'text-secondary', 'text-primary']
+---
+
+<section class="py-20 bg-white" aria-labelledby="experience-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <h2 id="experience-heading" class="font-headline text-3xl md:text-4xl text-primary font-extrabold mb-4">
+        {t('experience.title')}
+      </h2>
+      <p class="text-on-surface-variant text-lg leading-relaxed">
+        {t('experience.description')}
+      </p>
+    </div>
+
+    <div id="experience-counters" class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-10">
+      {parsedStats.map((stat, i) => (
+        <div
+          class="counter-item bg-white border border-outline-variant/30 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm opacity-0 translate-y-5"
+          style={`transition: opacity 0.7s ease, transform 0.7s ease; transition-delay: ${i * 120}ms`}
+        >
+          <span class={`material-symbols-outlined ${iconColors[i % iconColors.length]} text-4xl mb-3`} aria-hidden="true">{icons[i % icons.length]}</span>
+          <span class="counter-value text-3xl md:text-4xl font-extrabold text-on-surface mb-1" data-target={String(stat.target)} data-prefix={stat.prefix}>0</span>
+          <span class="text-sm text-on-surface-variant font-medium">{stat.label}</span>
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center">
+      <p class="text-on-surface-variant text-base md:text-lg mb-6">
+        {t('experience.closing')}
+      </p>
+      <a
+        href="#cotizacion"
+        class="inline-flex items-center gap-2 bg-on-surface text-white font-bold px-8 py-4 rounded-full hover:bg-on-surface/90 transition-all shadow-lg active:scale-95"
+      >
+        {t('experience.cta')}
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  function formatNumber(n: number): string {
+    return n.toLocaleString('en-US')
+  }
+
+  function animateCounter(el: HTMLElement, target: number, prefix: string, duration: number) {
+    const start = performance.now()
+
+    function tick(now: number) {
+      const elapsed = now - start
+      const progress = Math.min(elapsed / duration, 1)
+      const eased = 1 - (1 - progress) * (1 - progress)
+      const current = Math.round(eased * target)
+      el.textContent = prefix + formatNumber(current)
+
+      if (progress < 1) {
+        requestAnimationFrame(tick)
+      } else {
+        el.textContent = prefix + formatNumber(target)
+      }
+    }
+
+    requestAnimationFrame(tick)
+  }
+
+  let animated = false
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && !animated) {
+          animated = true
+          const container = entry.target as HTMLElement
+
+          const items = container.querySelectorAll<HTMLElement>('.counter-item')
+          items.forEach((item) => {
+            item.classList.remove('opacity-0', 'translate-y-5')
+            item.classList.add('opacity-100', 'translate-y-0')
+          })
+
+          const values = container.querySelectorAll<HTMLElement>('.counter-value')
+          values.forEach((el) => {
+            const target = parseInt(el.dataset.target || '0', 10)
+            const prefix = el.dataset.prefix || ''
+            animateCounter(el, target, prefix, 1800)
+          })
+
+          observer.unobserve(container)
+        }
+      })
+    },
+    { threshold: 0.3 }
+  )
+
+  const root = document.getElementById('experience-counters')
+  if (root) observer.observe(root)
+</script>
