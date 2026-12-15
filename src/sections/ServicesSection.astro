@@ -24,7 +24,7 @@ const services = getServices(lang)
       {services.map((service) => (
         <a
           href={service.href}
-          class="group relative snap-start shrink-0 w-64 sm:w-72 lg:w-auto lg:flex-1 min-h-[440px] sm:min-h-[480px] overflow-hidden lg:skew-x-[-8deg]"
+          class="group relative snap-start shrink-0 w-64 sm:w-72 lg:w-auto lg:flex-1 min-h-[440px] sm:min-h-[480px] overflow-hidden"
         >
           <img
             src={service.image}
@@ -35,7 +35,7 @@ const services = getServices(lang)
             height="600"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/15"></div>
-          <div class="relative z-10 h-full flex flex-col justify-between p-5 md:p-6 text-white lg:skew-x-[8deg] lg:px-7">
+          <div class="relative z-10 h-full flex flex-col justify-between p-5 md:p-6 text-white">
             <span class="text-3xl md:text-4xl font-extrabold leading-none">{service.number}.</span>
             <div>
               <h3 class="font-headline text-sm md:text-base font-extrabold uppercase leading-tight mb-4">{service.title}</h3>
