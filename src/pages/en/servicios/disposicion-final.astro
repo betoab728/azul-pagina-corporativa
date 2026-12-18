@@ -1,0 +1,22 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../../i18n/utils'
+import PageLayout from '../../../layouts/PageLayout.astro'
+import DisposicionFinalHeroSection from '../../../sections/DisposicionFinalHeroSection.astro'
+import DisposicionFinalQueEsSection from '../../../sections/DisposicionFinalQueEsSection.astro'
+import DisposicionFinalGanaSection from '../../../sections/DisposicionFinalGanaSection.astro'
+import DisposicionFinalCtaSection from '../../../sections/DisposicionFinalCtaSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Final Disposal of Hazardous and Non-Hazardous Waste | Azul Sostenible"
+  description="Final disposal of hazardous and non-hazardous waste in authorized infrastructure, with safe handling, traceability and environmental compliance."
+>
+  <DisposicionFinalHeroSection lang={lang} />
+  <DisposicionFinalQueEsSection lang={lang} />
+  <DisposicionFinalGanaSection lang={lang} />
+  <DisposicionFinalCtaSection lang={lang} />
+</PageLayout>

@@ -1,0 +1,75 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getBiocontaminados } from '../data/biocontaminados'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getBiocontaminados(lang)
+---
+
+<section id="biocontaminados-servicio" class="py-section-padding bg-surface" aria-labelledby="biocontaminados-servicio-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <h2 id="biocontaminados-servicio-heading" class="font-headline text-3xl md:text-4xl font-extrabold mb-4">
+        <span class="text-secondary">{c.servicio.title}</span>
+        <span class="text-primary">{c.servicio.titleHighlight}</span>
+      </h2>
+      <p class="text-on-surface-variant text-lg">{c.servicio.description}</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-5">
+      <article class="lg:col-span-2 bg-white border border-outline-variant/40 rounded-2xl p-6 md:p-8 shadow-sm">
+        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">factory</span>
+        </div>
+        <h3 class="font-headline text-2xl font-bold text-primary mb-2">{c.servicio.mainCard.title}</h3>
+        <p class="text-on-surface-variant mb-6 max-w-2xl leading-relaxed">{c.servicio.mainCard.description}</p>
+        <div class="rounded-xl overflow-hidden">
+          <img
+            src="/web/biocontaminados-planta.jpg"
+            alt={c.servicio.mainCard.title}
+            class="w-full h-auto object-contain"
+            loading="lazy"
+            width="456"
+            height="150"
+          />
+        </div>
+      </article>
+
+      <article class="bg-primary text-white rounded-2xl p-6 md:p-8 shadow-lg flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-secondary text-white flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">eco</span>
+        </div>
+        <h3 class="font-headline text-2xl font-bold mb-3">{c.servicio.processCard.title}</h3>
+        <p class="text-sm text-white/80 leading-relaxed mb-5">{c.servicio.processCard.description}</p>
+        <ul class="space-y-2 mb-6">
+          {c.servicio.processCard.steps.map(step => (
+            <li class="flex items-center gap-2 text-sm">
+              <span class="material-symbols-outlined text-secondary-container text-lg" aria-hidden="true">check_circle</span>
+              {step}
+            </li>
+          ))}
+        </ul>
+        <a href="#biocontaminados-incluye" class="mt-auto inline-flex items-center gap-2 text-secondary-container font-bold text-sm hover:gap-3 transition-all">
+          {c.servicio.processCard.cta}
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+        </a>
+      </article>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      {c.servicio.bottomCards.map(card => (
+        <article class="bg-white border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">{card.icon}</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-base font-bold text-primary leading-tight mb-1">{card.title}</h3>
+              <p class="text-sm text-on-surface-variant leading-relaxed">{card.description}</p>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,29 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getSaneamientoAmbiental } from '../data/saneamiento-ambiental'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getSaneamientoAmbiental(lang)
+---
+
+<section class="py-section-padding bg-surface" aria-labelledby="saneamiento-gana-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <h2 id="saneamiento-gana-heading" class="font-headline text-4xl md:text-5xl text-primary font-extrabold mb-4">
+        {c.gana.title}
+      </h2>
+      <p class="text-on-surface-variant text-lg">{c.gana.description}</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-y-8">
+      {c.gana.items.map(item => (
+        <div class="flex flex-col items-center text-center px-4 md:border-r md:last:border-r-0 border-outline-variant/40">
+          <div class="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center mb-3">
+            <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">{item.icon}</span>
+          </div>
+          <span class="text-sm font-bold text-primary leading-tight">{item.title}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

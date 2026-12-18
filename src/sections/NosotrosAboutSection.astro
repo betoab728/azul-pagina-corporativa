@@ -3,15 +3,18 @@ import type { SupportedLocale } from '../i18n/utils'
 import { useTranslations } from '../i18n/utils'
 import { getChecklistItems } from '../data/nosotros'
 
-// TODO: Reemplazar con imagen real del cliente
-const aboutImage = '/nosotrosabout.jpeg'
+const aboutImages = [
+  '/web/colegio-lavictoria.jpg',
+  '/web/reunion-oficina.jpg',
+  '/web/planta-supervisor.jpg',
+]
 interface Props { lang?: SupportedLocale }
 const { lang = 'es' } = Astro.props
 const t = useTranslations(lang)
 const checklistItems = getChecklistItems(lang)
 ---
 
-<section class="py-section-padding" aria-labelledby="nosotros-about-heading">
+<section id="nosotros-about" class="py-section-padding" aria-labelledby="nosotros-about-heading">
   <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
 
@@ -34,16 +37,90 @@ const checklistItems = getChecklistItems(lang)
 
       <div class="relative group">
         <div class="absolute -inset-4 bg-primary/5 rounded-2xl group-hover:bg-primary/10 transition-colors" aria-hidden="true"></div>
-        <img
-          src={aboutImage}
-          alt={t('nosotros.about.img_alt')}
-          class="relative w-full aspect-[4/3] object-cover rounded-2xl shadow-xl border border-outline-variant"
-          loading="lazy"
-          width="600"
-          height="450"
-        />
+        <div
+          id="nosotros-about-carousel"
+          class="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl border border-outline-variant"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label={t('nosotros.about.img_alt')}
+        >
+          {aboutImages.map((src, i) => (
+            <img
+              src={src}
+              alt={t('nosotros.about.img_alt')}
+              class={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${i === 0 ? 'opacity-100' : 'opacity-0'}`}
+              data-slide={i}
+              loading="lazy"
+              width="600"
+              height="450"
+            />
+          ))}
+          <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-20">
+            {aboutImages.map((_, i) => (
+              <button
+                type="button"
+                data-dot={i}
+                aria-label={`${t('nosotros.about.img_alt')} ${i + 1}`}
+                aria-current={i === 0 ? 'true' : 'false'}
+                class={`h-2 rounded-full transition-all duration-300 ${i === 0 ? 'w-6 bg-white' : 'w-2 bg-white/60'}`}
+              ></button>
+            ))}
+          </div>
+        </div>
       </div>
 
     </div>
   </div>
 </section>
+
+<script>
+  (function () {
+    const carousel = document.getElementById('nosotros-about-carousel')
+    if (!carousel) return
+
+    const slides = Array.from(carousel.querySelectorAll<HTMLElement>('[data-slide]'))
+    const dots = Array.from(carousel.querySelectorAll<HTMLElement>('[data-dot]'))
+    const total = slides.length
+    if (total < 2) return
+
+    let current = 0
+    let timer: ReturnType<typeof setInterval> | undefined
+
+    const stop = () => {
+      if (timer) clearInterval(timer)
+    }
+
+    const show = (index: number) => {
+      current = (index + total) % total
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('opacity-100', i === current)
+        slide.classList.toggle('opacity-0', i !== current)
+      })
+      dots.forEach((dot, i) => {
+        const active = i === current
+        dot.classList.toggle('w-6', active)
+        dot.classList.toggle('bg-white', active)
+        dot.classList.toggle('w-2', !active)
+        dot.classList.toggle('bg-white/60', !active)
+        dot.setAttribute('aria-current', active ? 'true' : 'false')
+      })
+    }
+
+    const start = () => {
+      stop()
+      timer = setInterval(() => show(current + 1), 4500)
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        show(i)
+        start()
+      })
+    })
+
+    carousel.addEventListener('mouseenter', stop)
+    carousel.addEventListener('mouseleave', start)
+
+    start()
+  })()
+</script>

@@ -1,0 +1,33 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getSaneamientoAmbiental } from '../data/saneamiento-ambiental'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getSaneamientoAmbiental(lang)
+---
+
+<section class="py-section-padding bg-surface-container-low" aria-labelledby="saneamiento-servicios-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <h2 id="saneamiento-servicios-heading" class="font-headline text-4xl md:text-5xl text-primary font-extrabold mb-4">
+        {c.servicios.title}
+        {c.servicios.titleHighlight && <span class="text-[#1a73c9]"> {c.servicios.titleHighlight}</span>}
+      </h2>
+      <p class="text-on-surface-variant text-lg">{c.servicios.description}</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {c.servicios.items.map(item => (
+        <article class="bg-white border border-outline-variant/40 rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+          <div class="flex items-start gap-4 mb-3">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">{item.icon}</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-primary leading-tight">{item.title}</h3>
+          </div>
+          <p class="text-sm text-on-surface-variant leading-relaxed">{item.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

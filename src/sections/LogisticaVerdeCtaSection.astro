@@ -1,0 +1,29 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getLogisticaVerde } from '../data/logistica-verde'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getLogisticaVerde(lang)
+---
+
+<section class="relative py-section-padding overflow-hidden" aria-labelledby="lv-cta-heading">
+  <div class="absolute inset-0 z-0" aria-hidden="true">
+    <img src="/web/hero-truck.jpg" alt="" class="w-full h-full object-cover object-center opacity-25" loading="lazy" width="1920" height="1080" />
+    <div class="absolute inset-0 bg-white/70"></div>
+  </div>
+
+  <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+    <h2 id="lv-cta-heading" class="font-headline text-3xl md:text-4xl lg:text-5xl font-extrabold italic leading-tight text-on-surface mb-6">
+      {c.cta.quoteBefore}
+      <span class="block text-secondary">{c.cta.quoteHighlight}</span>
+    </h2>
+    <p class="text-on-surface-variant text-lg md:text-xl mb-8">
+      {c.cta.descBefore}<span class="font-bold text-primary">{c.cta.descHighlight}</span>
+    </p>
+    <a href="/contacto" class="inline-flex items-center gap-2 bg-secondary text-white font-bold px-8 py-4 rounded-full hover:bg-secondary/90 transition-all shadow-lg active:scale-95 mb-4">
+      {c.cta.button}
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+    </a>
+    <p class="text-sm text-on-surface-variant">{c.cta.note}</p>
+  </div>
+</section>

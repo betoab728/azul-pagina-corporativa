@@ -1,0 +1,22 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../i18n/utils'
+import PageLayout from '../../layouts/PageLayout.astro'
+import InversionistasHeroSection from '../../sections/InversionistasHeroSection.astro'
+import InversionistasStripSection from '../../sections/InversionistasStripSection.astro'
+import InversionistasProjectsSection from '../../sections/InversionistasProjectsSection.astro'
+import InversionistasCtaSection from '../../sections/InversionistasCtaSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Investors | Azul Sostenible"
+  description="Investment opportunities in sustainable environmental infrastructure in Piura, Bagua and Lima: waste treatment and final disposal projects."
+>
+  <InversionistasHeroSection lang={lang} />
+  <InversionistasStripSection lang={lang} />
+  <InversionistasProjectsSection lang={lang} />
+  <InversionistasCtaSection lang={lang} />
+</PageLayout>

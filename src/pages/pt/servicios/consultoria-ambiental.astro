@@ -1,0 +1,24 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../../i18n/utils'
+import PageLayout from '../../../layouts/PageLayout.astro'
+import ConsultoriaHeroSection from '../../../sections/ConsultoriaHeroSection.astro'
+import ConsultoriaQueEsSection from '../../../sections/ConsultoriaQueEsSection.astro'
+import ConsultoriaServiciosSection from '../../../sections/ConsultoriaServiciosSection.astro'
+import ConsultoriaGanaSection from '../../../sections/ConsultoriaGanaSection.astro'
+import ConsultoriaWhySection from '../../../sections/ConsultoriaWhySection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Consultoria Ambiental | Azul Sostenible"
+  description="Consultoria em gestão ambiental: planos de minimização, diagnósticos, capacitações, planos de sustentabilidade e acompanhamento em fiscalizações."
+>
+  <ConsultoriaHeroSection lang={lang} />
+  <ConsultoriaQueEsSection lang={lang} />
+  <ConsultoriaServiciosSection lang={lang} />
+  <ConsultoriaGanaSection lang={lang} />
+  <ConsultoriaWhySection lang={lang} />
+</PageLayout>

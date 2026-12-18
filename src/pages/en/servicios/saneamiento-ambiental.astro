@@ -1,0 +1,24 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../../i18n/utils'
+import PageLayout from '../../../layouts/PageLayout.astro'
+import SaneamientoHeroSection from '../../../sections/SaneamientoHeroSection.astro'
+import SaneamientoQueEsSection from '../../../sections/SaneamientoQueEsSection.astro'
+import SaneamientoServiciosSection from '../../../sections/SaneamientoServiciosSection.astro'
+import SaneamientoGanaSection from '../../../sections/SaneamientoGanaSection.astro'
+import SaneamientoIngenieriaSection from '../../../sections/SaneamientoIngenieriaSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Environmental Sanitation | Azul Sostenible"
+  description="Comprehensive environmental sanitation: pond cleaning and maintenance, wastewater and sludge suction, rodent control, fumigation and industrial cleaning."
+>
+  <SaneamientoHeroSection lang={lang} />
+  <SaneamientoQueEsSection lang={lang} />
+  <SaneamientoServiciosSection lang={lang} />
+  <SaneamientoGanaSection lang={lang} />
+  <SaneamientoIngenieriaSection lang={lang} />
+</PageLayout>

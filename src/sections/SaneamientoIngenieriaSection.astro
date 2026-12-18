@@ -1,0 +1,51 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getSaneamientoAmbiental } from '../data/saneamiento-ambiental'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getSaneamientoAmbiental(lang)
+---
+
+<section class="py-section-padding bg-primary text-white" aria-labelledby="saneamiento-ingenieria-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-10 lg:gap-16 items-start">
+      <div>
+        <h2 id="saneamiento-ingenieria-heading" class="font-headline text-4xl md:text-5xl font-extrabold leading-tight mb-5">
+          {c.ingenieria.title}
+          <span class="block text-secondary-container">{c.ingenieria.titleHighlight}</span>
+        </h2>
+        <p class="text-white/80 text-lg leading-relaxed max-w-2xl mb-10">{c.ingenieria.description}</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-8">
+          {c.ingenieria.features.map(feature => (
+            <div class="flex gap-4 border-l-2 border-white/20 pl-4">
+              <span class="material-symbols-outlined text-secondary-container text-3xl shrink-0" aria-hidden="true">{feature.icon}</span>
+              <div>
+                <h3 class="font-headline text-sm font-extrabold uppercase tracking-wide mb-1">{feature.title}</h3>
+                <p class="text-white/75 text-sm leading-relaxed">{feature.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="bg-white text-on-surface rounded-2xl shadow-xl p-6 md:p-8">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-11 h-11 rounded-full bg-primary text-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">fact_check</span>
+          </div>
+          <h3 class="font-headline text-base font-extrabold text-primary leading-tight">{c.ingenieria.control.title}</h3>
+        </div>
+        <p class="text-sm text-on-surface-variant mb-5">{c.ingenieria.control.subtitle}</p>
+        <ul class="space-y-4">
+          {c.ingenieria.control.steps.map(step => (
+            <li class="flex items-center justify-between gap-3 border-b border-outline-variant/30 pb-3 last:border-b-0 last:pb-0">
+              <span class="text-sm font-medium text-on-surface">{step}</span>
+              <span class="material-symbols-outlined text-secondary text-xl shrink-0" aria-hidden="true">check_circle</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

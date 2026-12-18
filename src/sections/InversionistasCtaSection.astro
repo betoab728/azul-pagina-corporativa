@@ -1,0 +1,26 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getInversionistas } from '../data/inversionistas'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getInversionistas(lang)
+---
+
+<section class="py-section-padding bg-surface-container-low" aria-labelledby="inversionistas-cta-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="bg-primary text-white rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 shadow-xl">
+      <div class="w-20 h-20 rounded-2xl bg-white/10 flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-secondary-container text-5xl" aria-hidden="true">factory</span>
+      </div>
+      <div class="flex-1 text-center md:text-left">
+        <h2 id="inversionistas-cta-heading" class="font-headline text-2xl md:text-3xl font-extrabold leading-tight mb-2">
+          {c.cta.titleBefore}<span class="text-secondary">{c.cta.titleHighlight}</span>{c.cta.titleAfter}
+        </h2>
+        <p class="text-white/80 leading-relaxed">{c.cta.description}</p>
+      </div>
+      <a href="/contacto" class="inline-flex items-center gap-2 bg-secondary text-white font-bold px-6 py-3 rounded-full hover:bg-secondary/90 transition-all shadow-lg active:scale-95 shrink-0">
+        {c.cta.button}
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,41 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getSaneamientoAmbiental } from '../data/saneamiento-ambiental'
+const heroImage = '/web/hero-pozas.jpg'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getSaneamientoAmbiental(lang)
+---
+
+<section id="saneamiento-hero" class="relative min-h-[560px] md:min-h-[640px] flex items-center pt-28 pb-12 overflow-hidden" aria-labelledby="saneamiento-hero-heading">
+  <div class="absolute inset-0 z-0" aria-hidden="true">
+    <img src={heroImage} alt="" class="w-full h-full object-cover object-center" loading="eager" width="1920" height="1080" />
+    <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(0, 40, 92, 0.95) 0%, rgba(0, 45, 100, 0.82) 40%, rgba(0, 45, 100, 0.15) 72%, rgba(0, 45, 100, 0) 100%);"></div>
+  </div>
+
+  <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="max-w-xl">
+      <span class="inline-flex items-center gap-2 px-4 py-1 bg-secondary-container text-on-secondary-container rounded-full text-sm font-bold mb-6">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">verified</span>
+        {c.hero.eyebrow}
+      </span>
+      <h1 id="saneamiento-hero-heading" class="font-headline text-[36px] md:text-5xl leading-tight text-white font-extrabold mb-5">
+        {c.hero.title}
+        <span class="block text-secondary-container">{c.hero.titleHighlight}</span>
+      </h1>
+      <p class="font-body text-base md:text-lg text-white/85 mb-8 leading-relaxed max-w-lg">
+        {c.hero.subtitle}
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="/contacto" class="inline-flex items-center gap-2 bg-secondary text-white font-bold px-6 py-3 rounded-full hover:bg-secondary/90 transition-all shadow-lg active:scale-95">
+          {c.hero.ctaPrimary}
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="#saneamiento-que-es" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-full hover:bg-white/90 transition-all shadow-lg">
+          {c.hero.ctaSecondary}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

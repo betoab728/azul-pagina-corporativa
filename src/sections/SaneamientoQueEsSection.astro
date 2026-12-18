@@ -1,0 +1,119 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+import { getSaneamientoAmbiental } from '../data/saneamiento-ambiental'
+const images = [
+  '/web/saneamiento-manguera.jpg',
+  '/web/saneamiento-ppe.jpg',
+  '/web/campo-supervision.jpg',
+]
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+const c = getSaneamientoAmbiental(lang)
+---
+
+<section id="saneamiento-que-es" class="py-section-padding bg-surface" aria-labelledby="saneamiento-que-es-heading">
+  <div class="max-w-7xl mx-auto px-6 md:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div>
+        <h2 id="saneamiento-que-es-heading" class="font-headline text-4xl md:text-5xl text-primary font-extrabold leading-tight mb-5">
+          {c.queEs.title}
+          <span class="block text-[#1a73c9]">{c.queEs.titleHighlight}</span>
+        </h2>
+        <p class="text-lg text-on-surface-variant leading-relaxed mb-8 max-w-xl">{c.queEs.description}</p>
+        <ul class="space-y-4">
+          {c.queEs.bullets.map(bullet => (
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-secondary text-2xl shrink-0" aria-hidden="true">{bullet.icon}</span>
+              <span class="text-on-surface font-medium leading-relaxed">{bullet.text}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="relative">
+        <div
+          id="saneamiento-carousel"
+          class="relative aspect-[4/5] md:aspect-[4/3] lg:aspect-[4/4] overflow-hidden rounded-2xl shadow-2xl"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label={c.hero.title + ' ' + c.hero.titleHighlight}
+        >
+          {images.map((src, i) => (
+            <img
+              src={src}
+              alt={c.hero.title + ' ' + c.hero.titleHighlight}
+              class={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${i === 0 ? 'opacity-100' : 'opacity-0'}`}
+              data-slide={i}
+              loading="lazy"
+              width="600"
+              height="600"
+            />
+          ))}
+          <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-20">
+            {images.map((_, i) => (
+              <button
+                type="button"
+                data-dot={i}
+                aria-label={`Imagen ${i + 1}`}
+                aria-current={i === 0 ? 'true' : 'false'}
+                class={`h-2 rounded-full transition-all duration-300 ${i === 0 ? 'w-6 bg-white' : 'w-2 bg-white/60'}`}
+              ></button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const carousel = document.getElementById('saneamiento-carousel')
+    if (!carousel) return
+
+    const slides = Array.from(carousel.querySelectorAll<HTMLElement>('[data-slide]'))
+    const dots = Array.from(carousel.querySelectorAll<HTMLElement>('[data-dot]'))
+    const total = slides.length
+    if (total < 2) return
+
+    let current = 0
+    let timer: ReturnType<typeof setInterval> | undefined
+
+    const stop = () => {
+      if (timer) clearInterval(timer)
+    }
+
+    const show = (index: number) => {
+      current = (index + total) % total
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('opacity-100', i === current)
+        slide.classList.toggle('opacity-0', i !== current)
+      })
+      dots.forEach((dot, i) => {
+        const active = i === current
+        dot.classList.toggle('w-6', active)
+        dot.classList.toggle('bg-white', active)
+        dot.classList.toggle('w-2', !active)
+        dot.classList.toggle('bg-white/60', !active)
+        dot.setAttribute('aria-current', active ? 'true' : 'false')
+      })
+    }
+
+    const start = () => {
+      stop()
+      timer = setInterval(() => show(current + 1), 4500)
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        show(i)
+        start()
+      })
+    })
+
+    carousel.addEventListener('mouseenter', stop)
+    carousel.addEventListener('mouseleave', start)
+
+    start()
+  })()
+</script>

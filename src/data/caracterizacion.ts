@@ -5,6 +5,9 @@ export interface ProcesoItem {
   iconColor: 'primary' | 'secondary'
   title: string
   description: string
+  destacado?: boolean
+  footerIcon?: string
+  footerText?: string
 }
 
 export interface BeneficioItem {
@@ -30,16 +33,25 @@ export interface ProcesoItemDestacado {
 const procesoItemsByLocale: Record<SupportedLocale, ProcesoItem[]> = {
   es: [
     {
-      icon: 'precision_manufacturing',
+      icon: 'engineering',
       iconColor: 'primary',
       title: 'Muestreo y medición en campo',
-      description: 'Evaluamos volumen, tipo y composición real de tus residuos mediante metodologías certificadas.',
+      description: 'Identificamos, segregamos, cuantificamos y registramos los residuos generados, aplicando procedimientos técnicos de caracterización.',
     },
     {
-      icon: 'analytics',
+      icon: 'bar_chart',
       iconColor: 'secondary',
       title: 'Análisis técnico y clasificación',
-      description: 'Determinamos categorías precisas y potencial de valorización para identificar ahorros inmediatos.',
+      description: 'Determinamos la composición, generación y clasificación de los residuos, identificando oportunidades de minimización, aprovechamiento y valorización.',
+      destacado: true,
+    },
+    {
+      icon: 'description',
+      iconColor: 'primary',
+      title: 'Informe técnico y propuestas de mejora',
+      description: 'Elaboramos informes con resultados cuantitativos, indicadores de generación y recomendaciones para optimizar costos, fortalecer el cumplimiento ambiental y mejorar la gestión de residuos.',
+      footerIcon: 'verified',
+      footerText: 'Válido para fiscalización',
     },
   ],
   en: [],

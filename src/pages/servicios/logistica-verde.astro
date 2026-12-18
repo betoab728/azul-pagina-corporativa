@@ -1,0 +1,26 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../i18n/utils'
+import PageLayout from '../../layouts/PageLayout.astro'
+import LogisticaVerdeHeroSection from '../../sections/LogisticaVerdeHeroSection.astro'
+import LogisticaVerdeServicioSection from '../../sections/LogisticaVerdeServicioSection.astro'
+import LogisticaVerdeTiposSection from '../../sections/LogisticaVerdeTiposSection.astro'
+import LogisticaVerdeWhySection from '../../sections/LogisticaVerdeWhySection.astro'
+import LogisticaVerdeImpactoSection from '../../sections/LogisticaVerdeImpactoSection.astro'
+import LogisticaVerdeCtaSection from '../../sections/LogisticaVerdeCtaSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Logística Verde de Residuos | Azul Sostenible"
+  description="Gestión integral de residuos peligrosos y no peligrosos: recolección, transporte autorizado, trazabilidad y disposición final responsable."
+>
+  <LogisticaVerdeHeroSection lang={lang} />
+  <LogisticaVerdeServicioSection lang={lang} />
+  <LogisticaVerdeTiposSection lang={lang} />
+  <LogisticaVerdeWhySection lang={lang} />
+  <LogisticaVerdeImpactoSection lang={lang} />
+  <LogisticaVerdeCtaSection lang={lang} />
+</PageLayout>

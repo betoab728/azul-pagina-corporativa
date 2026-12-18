@@ -1,0 +1,19 @@
+---
+import type { SupportedLocale } from '../i18n/utils'
+interface Props { lang?: SupportedLocale }
+const { lang = 'es' } = Astro.props
+---
+
+<section class="py-section-padding bg-surface-container-low text-center" aria-labelledby="biocontaminados-cierre-heading">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 id="biocontaminados-cierre-heading" class="font-headline text-2xl md:text-4xl font-extrabold italic leading-tight text-primary mb-5">
+      “Primero garantizamos un <span class="text-secondary">tratamiento seguro y una disposición final responsable</span>. Luego, protegemos la salud pública y el medio ambiente.”
+    </h2>
+    <span class="block w-14 h-[3px] bg-secondary mx-auto mb-6" aria-hidden="true"></span>
+    <a href="/contacto" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-7 py-3 rounded-full hover:bg-primary/90 transition-all shadow-lg">
+      Solicitar Diagnóstico Integral
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+    </a>
+    <p class="text-xs md:text-sm text-on-surface-variant mt-4">Sin compromiso. Evaluación técnica inicial disponible.</p>
+  </div>
+</section>

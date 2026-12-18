@@ -131,10 +131,15 @@ const ui = {
     'acreditaciones.logistica.title': 'Capacidad Logística y Operativa Certificada',
 
     // ── Acreditaciones Operaciones ────────────────────────────────
-    'acreditaciones.operaciones.title': 'OPERACIONES AUTORIZADAS POR EL ESTADO PERUANO',
-    'acreditaciones.operaciones.img_alt': 'Inspección técnica de sistemas de filtración industrial',
+    'acreditaciones.operaciones.badge': 'ACREDITACIONES E INFRAESTRUCTURA',
+    'acreditaciones.operaciones.title': 'Operaciones Autorizadas e Infraestructura Especializada',
+    'acreditaciones.operaciones.img_alt': 'Equipo técnico de Azul Sostenible en operaciones autorizadas',
     'acreditaciones.operaciones.registro_title': 'Registro EO–RS Autorizado por MINAM',
     'acreditaciones.operaciones.registro_body': 'Autoriza la gestión de residuos peligrosos y no peligrosos. Te respalda legalmente frente a fiscalizaciones de OEFA y auditorías de sostenibilidad ESG corporativas.',
+    'acreditaciones.operaciones.item2_title': 'Infraestructura de Disposición Final',
+    'acreditaciones.operaciones.item2_body': 'Infraestructura autorizada para la disposición final de residuos peligrosos y no peligrosos.',
+    'acreditaciones.operaciones.item3_title': 'Tratamiento y Disposición de Biocontaminados',
+    'acreditaciones.operaciones.item3_body': 'Plantas e instalaciones especializadas para el tratamiento y disposición final segura de residuos biocontaminados.',
     'acreditaciones.operaciones.cta_alcance': 'ABRIR ALCANCE',
     'acreditaciones.operaciones.cta_registro': 'ABRIR REGISTRO AUTORITATIVO',
 
@@ -246,7 +251,7 @@ const ui = {
 
     // ── Nosotros About ───────────────────────────────────────────
     'nosotros.about.title': '¿Qué hace Azul Sostenible y a quién ayuda?',
-    'nosotros.about.body': 'Ayudamos a organizaciones del sector industrial, minero, salud y agroindustrial a cumplir la normativa ambiental, reducir riesgos legales y optimizar costos mediante una gestión técnica, trazable y sostenible de sus residuos.',
+    'nosotros.about.body': 'Acompañamos a empresas industriales, mineras, pesqueras, agroindustriales y del sector salud mediante soluciones integrales de gestión de residuos y cumplimiento ambiental, contribuyendo a un desarrollo más sostenible.',
     'nosotros.about.img_alt': 'Personal técnico de Azul Sostenible',
 
     'nosotros.cierre.title': 'LAS EMPRESAS INTELIGENTES GESTIONAN RESIDUOS, LAS EMPRESAS LÍDERES GESTIONAN IMPACTO',
@@ -254,9 +259,11 @@ const ui = {
     'nosotros.compliance.title': '¿Cómo ayudamos a las empresas a cumplir la normativa ambiental?',
     'nosotros.compliance.body': 'Acompañamos a las empresas en el cumplimiento de la normativa ambiental, fiscalizaciones de OEFA y exigencias regulatorias, asegurando trazabilidad, documentación válida y reducción de riesgos legales.',
 
-    'nosotros.hero.title': 'EMPRESA ESPECIALIZADA EN LA GESTIÓN DE RESIDUOS SÓLIDOS, PELIGROSOS E INDUSTRIALES PARA EMPRESAS EN PERÚ',
-    'nosotros.hero.subtitle': 'Evolucionamos de una gestión tradicional a una gestión inteligente y circular de residuos, enfocada en reducir costos, evitar sanciones y mejorar la eficiencia operativa.',
-    'nosotros.hero.cta': 'SOLICITA UNA ASESORÍA',
+    'nosotros.hero.label': 'NOSOTROS | AZUL SOSTENIBLE S.A.C. BIC',
+    'nosotros.hero.title': 'Ingeniería ambiental',
+    'nosotros.hero.title_highlight': 'para un Perú más sostenible',
+    'nosotros.hero.subtitle': 'Somos una empresa peruana especializada en la gestión integral de residuos sólidos, peligrosos e industriales, con infraestructura de tratamiento y disposición final, soluciones de saneamiento ambiental y consultoría técnica, comprometidos con la economía circular y el cumplimiento normativo.',
+    'nosotros.hero.cta': 'CONOCE NUESTRA EMPRESA',
 
     'nosotros.mvv.mission_body': 'Buscar la innovación y promover un nuevo modelo empresarial en el sector residuos sólidos mediante la Gestión Racional y Manejo Sostenible de los Residuos Sólidos, líquidos y Saneamiento Ambiental a nivel nacional.',
     'nosotros.mvv.vision_body': 'Ser una empresa referente en gestión ambiental, sostenibilidad y economía circular en el Perú, impulsando empresas responsables y competitivas.',
@@ -544,22 +551,28 @@ const ui = {
     'americana.resumen.card3_desc': 'Resultados de laboratorio que garantizan la no peligrosidad.',
 
     // ── Caracterización Hero ─────────────────────────────────────
-    'caracterizacion.hero.title': 'Caracterización de residuos sólidos',
-    'caracterizacion.hero.subtitle': 'Reducimos tu costo de disposición final entre 30% y 80% mediante reclasificación técnica con respaldo normativo.',
+    'caracterizacion.hero.eyebrow': 'Soluciones de Ingeniería Ambiental',
+    'caracterizacion.hero.title': 'Caracterización de',
+    'caracterizacion.hero.title_highlight': 'residuos sólidos',
+    'caracterizacion.hero.subtitle': 'Identificamos y cuantificamos los residuos generados por tu empresa mediante evaluaciones en campo, muestreo y análisis técnicos, proporcionando información confiable para optimizar su manejo, valorización y disposición final.',
     'caracterizacion.hero.cta': 'Quiero mi caracterización',
     'caracterizacion.hero.badge': 'Respaldo Normativo',
-    'caracterizacion.hero.img_alt': 'Planta industrial con equipamiento moderno de gestión de residuos',
+    'caracterizacion.hero.img_alt': 'Equipo técnico de Azul Sostenible en campo',
+    'caracterizacion.hero.feature1': 'Información confiable',
+    'caracterizacion.hero.feature2': 'Soporte técnico',
+    'caracterizacion.hero.feature3': 'Gestión eficiente',
+    'caracterizacion.hero.feature4': 'Cumplimiento normativo',
 
     // ── Caracterización Incluye ──────────────────────────────────
-    'caracterizacion.incluye.title': '¿Qué incluye?',
-    'caracterizacion.incluye.subtitle': 'Nuestro proceso de caracterización es riguroso, repetible y orientado a resultados de auditoría.',
+    'caracterizacion.incluye.title': '¿Qué incluye nuestro servicio de caracterización?',
+    'caracterizacion.incluye.subtitle': 'Desarrollamos estudios de caracterización mediante procedimientos técnicos de campo, análisis de información y elaboración de informes que permiten tomar decisiones sustentadas sobre la gestión de residuos sólidos.',
 
     // ── Caracterización Proceso ──────────────────────────────────
     'caracterizacion.proceso.label': 'Diagnóstico Técnico',
     'caracterizacion.proceso.title': '¿En qué consiste?',
-    'caracterizacion.proceso.body1': 'El diagnóstico que revela exactamente qué residuos genera tu organización. Identificamos, medimos y clasificamos tus residuos para que tomes decisiones basadas en datos reales, no en estimaciones.',
+    'caracterizacion.proceso.body1': 'Realizamos estudios técnicos para identificar, cuantificar y clasificar los residuos sólidos generados por tu organización, determinando su composición, características y potencial de valorización, con información verificable para optimizar su gestión y reducir costos operativos.',
     'caracterizacion.proceso.quote': 'LO QUE NO SE MIDE, NO SE GESTIONA.',
-    'caracterizacion.proceso.body2': 'Nosotros te damos la información completa y precisa que tu operación necesita para una transición efectiva hacia la economía circular.',
+    'caracterizacion.proceso.body2': 'Proporcionamos información técnica confiable para mejorar la segregación, identificar oportunidades de valorización, optimizar los costos de manejo y fortalecer el cumplimiento de la normativa ambiental vigente.',
     'caracterizacion.proceso.img_alt': 'Ingeniera ambiental realizando diagnóstico técnico con tablet industrial',
 
     'caracterizacion.cierre.title': 'CONOCER TUS RESIDUOS ES EL PRIMER PASO PARA REDUCIR COSTOS, MEJORAR TU OPERACIÓN Y AVANZAR HACIA LA SOSTENIBILIDAD.',
@@ -907,7 +920,7 @@ const ui = {
 
     // ── Reclasificación Proceso ──────────────────────────────────
     'reclasificacion.proceso.title': 'La reclasificación convierte tus residuos peligrosos en ahorros',
-    'reclasificacion.proceso.body': 'Analizamos tus residuos, comprobamos su verdadera categoría y preparamos todo el sustento técnico para actualizar su clasificación oficial ante el MINAM.',
+    'reclasificacion.proceso.body': 'Analizamos y evaluamos residuos gestionados como peligrosos mediante ensayos de laboratorio y estudios técnicos, para sustentar su reclasificación como no peligrosos ante el MINAM y reducir los costos de su gestión.',
     'reclasificacion.proceso.quote': 'Menos peligrosidad = Menos pagos = Más valor para tu empresa.',
     'reclasificacion.proceso.cta': 'Más Información',
     'reclasificacion.proceso.img_alt': 'Proceso de certificación y auditoría ambiental',
@@ -1067,10 +1080,15 @@ const ui = {
     'acreditaciones.logistica.title': 'Certified Logistics and Operational Capacity',
 
     // ── Acreditaciones Operaciones ────────────────────────────────
-    'acreditaciones.operaciones.title': 'OPERATIONS AUTHORIZED BY THE PERUVIAN STATE',
-    'acreditaciones.operaciones.img_alt': 'Technical inspection of industrial filtration systems',
+    'acreditaciones.operaciones.badge': 'ACCREDITATIONS AND INFRASTRUCTURE',
+    'acreditaciones.operaciones.title': 'Authorized Operations and Specialized Infrastructure',
+    'acreditaciones.operaciones.img_alt': 'Azul Sostenible technical team in authorized operations',
     'acreditaciones.operaciones.registro_title': 'EO–RS Registry Authorized by MINAM',
     'acreditaciones.operaciones.registro_body': 'Authorizes the management of hazardous and non-hazardous waste. Legally backs you against OEFA inspections and corporate ESG sustainability audits.',
+    'acreditaciones.operaciones.item2_title': 'Final Disposal Infrastructure',
+    'acreditaciones.operaciones.item2_body': 'Authorized infrastructure for the final disposal of hazardous and non-hazardous waste.',
+    'acreditaciones.operaciones.item3_title': 'Treatment and Disposal of Biohazardous Waste',
+    'acreditaciones.operaciones.item3_body': 'Specialized plants and facilities for the safe treatment and final disposal of biohazardous waste.',
     'acreditaciones.operaciones.cta_alcance': 'OPEN SCOPE',
     'acreditaciones.operaciones.cta_registro': 'OPEN AUTHORITATIVE REGISTRY',
 
@@ -1182,7 +1200,7 @@ const ui = {
 
     // ── Nosotros About ───────────────────────────────────────────
     'nosotros.about.title': 'What does Azul Sostenible do and who does it help?',
-    'nosotros.about.body': 'We help organizations in the industrial, mining, healthcare and agro-industrial sectors to comply with environmental regulations, reduce legal risks and optimize costs through technical, traceable and sustainable waste management.',
+    'nosotros.about.body': 'We support industrial, mining, fishing, agro-industrial and healthcare companies through comprehensive waste management and environmental compliance solutions, contributing to more sustainable development.',
     'nosotros.about.img_alt': 'Azul Sostenible technical staff',
 
     'nosotros.cierre.title': 'SMART COMPANIES MANAGE WASTE, LEADING COMPANIES MANAGE IMPACT',
@@ -1190,9 +1208,11 @@ const ui = {
     'nosotros.compliance.title': 'How do we help companies comply with environmental regulations?',
     'nosotros.compliance.body': 'We accompany companies in complying with environmental regulations, OEFA inspections and regulatory requirements, ensuring traceability, valid documentation and reduction of legal risks.',
 
-    'nosotros.hero.title': 'COMPANY SPECIALIZED IN SOLID, HAZARDOUS AND INDUSTRIAL WASTE MANAGEMENT FOR BUSINESSES IN PERU',
-    'nosotros.hero.subtitle': 'We evolve from traditional management to intelligent and circular waste management, focused on reducing costs, avoiding sanctions and improving operational efficiency.',
-    'nosotros.hero.cta': 'REQUEST A CONSULTATION',
+    'nosotros.hero.label': 'ABOUT US | AZUL SOSTENIBLE S.A.C. BIC',
+    'nosotros.hero.title': 'Environmental engineering',
+    'nosotros.hero.title_highlight': 'for a more sustainable Peru',
+    'nosotros.hero.subtitle': 'We are a Peruvian company specialized in the comprehensive management of solid, hazardous and industrial waste, with treatment and final disposal infrastructure, environmental sanitation solutions and technical consulting, committed to circular economy and regulatory compliance.',
+    'nosotros.hero.cta': 'GET TO KNOW OUR COMPANY',
 
     'nosotros.mvv.mission_body': 'To pursue innovation and promote a new business model in the solid waste sector through Rational Management and Sustainable Handling of Solid and Liquid Waste and Environmental Sanitation nationwide.',
     'nosotros.mvv.vision_body': 'To be a leading company in environmental management, sustainability and circular economy in Peru, driving responsible and competitive companies.',
@@ -1722,22 +1742,28 @@ const ui = {
     'americana.resumen.card3_desc': 'Laboratory results that guarantee non-hazardousness.',
 
     // ── Caracterización Hero ─────────────────────────────────────
-    'caracterizacion.hero.title': 'Solid Waste Characterization',
-    'caracterizacion.hero.subtitle': 'We reduce your final disposal cost by 30% to 80% through technical reclassification with regulatory backing.',
+    'caracterizacion.hero.eyebrow': 'Environmental Engineering Solutions',
+    'caracterizacion.hero.title': 'Solid waste',
+    'caracterizacion.hero.title_highlight': 'characterization',
+    'caracterizacion.hero.subtitle': 'We identify and quantify the waste generated by your company through field evaluations, sampling and technical analysis, providing reliable information to optimize its handling, valorization and final disposal.',
     'caracterizacion.hero.cta': 'I want my characterization',
     'caracterizacion.hero.badge': 'Regulatory Support',
-    'caracterizacion.hero.img_alt': 'Industrial plant with modern waste management equipment',
+    'caracterizacion.hero.img_alt': 'Azul Sostenible technical team in the field',
+    'caracterizacion.hero.feature1': 'Reliable information',
+    'caracterizacion.hero.feature2': 'Technical support',
+    'caracterizacion.hero.feature3': 'Efficient management',
+    'caracterizacion.hero.feature4': 'Regulatory compliance',
 
     // ── Caracterización Incluye ──────────────────────────────────
-    'caracterizacion.incluye.title': 'What does it include?',
-    'caracterizacion.incluye.subtitle': 'Our characterization process is rigorous, repeatable and oriented to audit results.',
+    'caracterizacion.incluye.title': 'What does our characterization service include?',
+    'caracterizacion.incluye.subtitle': 'We develop characterization studies through technical field procedures, information analysis and report preparation that enable informed decisions on solid waste management.',
 
     // ── Caracterización Proceso ──────────────────────────────────
     'caracterizacion.proceso.label': 'Technical Diagnosis',
     'caracterizacion.proceso.title': 'What does it consist of?',
-    'caracterizacion.proceso.body1': 'The diagnosis that reveals exactly what waste your organization generates. We identify, measure and classify your waste so you can make decisions based on real data, not estimates.',
+    'caracterizacion.proceso.body1': 'We carry out technical studies to identify, quantify and classify the solid waste generated by your organization, determining its composition, characteristics and valorization potential, with verifiable information to optimize its management and reduce operating costs.',
     'caracterizacion.proceso.quote': 'WHAT IS NOT MEASURED, IS NOT MANAGED.',
-    'caracterizacion.proceso.body2': 'We provide you with the complete and accurate information your operation needs for an effective transition towards the circular economy.',
+    'caracterizacion.proceso.body2': 'We provide reliable technical information to improve segregation, identify valorization opportunities, optimize handling costs and strengthen compliance with current environmental regulations.',
     'caracterizacion.proceso.img_alt': 'Environmental engineer performing technical diagnosis with industrial tablet',
 
     'caracterizacion.cierre.title': 'KNOWING YOUR WASTE IS THE FIRST STEP TO REDUCE COSTS, IMPROVE YOUR OPERATION AND ADVANCE TOWARDS SUSTAINABILITY.',
@@ -1847,7 +1873,7 @@ const ui = {
 
     // ── Reclasificación Proceso ──────────────────────────────────
     'reclasificacion.proceso.title': 'Reclassification turns your hazardous waste into savings',
-    'reclasificacion.proceso.body': 'We analyze your waste, verify its true category, and prepare all the technical support to update its official classification before MINAM.',
+    'reclasificacion.proceso.body': 'We analyze and evaluate waste managed as hazardous through laboratory tests and technical studies, to support its reclassification as non-hazardous before MINAM and reduce its management costs.',
     'reclasificacion.proceso.quote': 'Less hazardous = Less costs = More value for your company.',
     'reclasificacion.proceso.cta': 'More Information',
     'reclasificacion.proceso.img_alt': 'Environmental certification and audit process',
@@ -2007,10 +2033,15 @@ const ui = {
     'acreditaciones.logistica.title': 'Capacidade Logística e Operacional Certificada',
 
     // ── Acreditaciones Operaciones ────────────────────────────────
-    'acreditaciones.operaciones.title': 'OPERAÇÕES AUTORIZADAS PELO ESTADO PERUANO',
-    'acreditaciones.operaciones.img_alt': 'Inspeção técnica de sistemas de filtragem industrial',
+    'acreditaciones.operaciones.badge': 'ACREDITAÇÕES E INFRAESTRUTURA',
+    'acreditaciones.operaciones.title': 'Operações Autorizadas e Infraestrutura Especializada',
+    'acreditaciones.operaciones.img_alt': 'Equipe técnica da Azul Sostenible em operações autorizadas',
     'acreditaciones.operaciones.registro_title': 'Registro EO–RS Autorizado pelo MINAM',
     'acreditaciones.operaciones.registro_body': 'Autoriza a gestão de resíduos perigosos e não perigosos. Oferece respaldo legal contra fiscalizações da OEFA e auditorias de sustentabilidade ESG corporativas.',
+    'acreditaciones.operaciones.item2_title': 'Infraestrutura de Destinação Final',
+    'acreditaciones.operaciones.item2_body': 'Infraestrutura autorizada para a destinação final de resíduos perigosos e não perigosos.',
+    'acreditaciones.operaciones.item3_title': 'Tratamento e Destinação de Biocontaminados',
+    'acreditaciones.operaciones.item3_body': 'Plantas e instalações especializadas para o tratamento e destinação final segura de resíduos biocontaminados.',
     'acreditaciones.operaciones.cta_alcance': 'ABRIR ESCOPO',
     'acreditaciones.operaciones.cta_registro': 'ABRIR REGISTRO AUTORITATIVO',
 
@@ -2122,7 +2153,7 @@ const ui = {
 
     // ── Nosotros About ───────────────────────────────────────────
     'nosotros.about.title': 'O que a Azul Sostenible faz e a quem ajuda?',
-    'nosotros.about.body': 'Ajudamos organizações do setor industrial, minerador, saúde e agroindustrial a cumprir a normativa ambiental, reduzir riscos legais e otimizar custos mediante uma gestão técnica, rastreável e sustentável dos seus resíduos.',
+    'nosotros.about.body': 'Acompanhamos empresas industriais, mineradoras, pesqueiras, agroindustriais e do setor saúde mediante soluções integrais de gestão de resíduos e conformidade ambiental, contribuindo para um desenvolvimento mais sustentável.',
     'nosotros.about.img_alt': 'Equipe técnica da Azul Sostenible',
 
     'nosotros.cierre.title': 'EMPRESAS INTELIGENTES GERENCIAM RESÍDUOS, EMPRESAS LÍDERES GERENCIAM IMPACTO',
@@ -2130,9 +2161,11 @@ const ui = {
     'nosotros.compliance.title': 'Como ajudamos as empresas a cumprir a legislação ambiental?',
     'nosotros.compliance.body': 'Acompanhamos as empresas no cumprimento da legislação ambiental, fiscalizações da OEFA e exigências regulatórias, assegurando rastreabilidade, documentação válida e redução de riscos legais.',
 
-    'nosotros.hero.title': 'EMPRESA ESPECIALIZADA NA GESTÃO DE RESÍDUOS SÓLIDOS, PERIGOSOS E INDUSTRIAIS PARA EMPRESAS NO PERU',
-    'nosotros.hero.subtitle': 'Evoluímos de uma gestão tradicional para uma gestão inteligente e circular de resíduos, focada em reduzir custos, evitar sanções e melhorar a eficiência operacional.',
-    'nosotros.hero.cta': 'SOLICITE UMA ASSESSORIA',
+    'nosotros.hero.label': 'SOBRE NÓS | AZUL SOSTENIBLE S.A.C. BIC',
+    'nosotros.hero.title': 'Engenharia ambiental',
+    'nosotros.hero.title_highlight': 'para um Peru mais sustentável',
+    'nosotros.hero.subtitle': 'Somos uma empresa peruana especializada na gestão integral de resíduos sólidos, perigosos e industriais, com infraestrutura de tratamento e destinação final, soluções de saneamento ambiental e consultoria técnica, comprometidos com a economia circular e a conformidade regulatória.',
+    'nosotros.hero.cta': 'CONHEÇA NOSSA EMPRESA',
 
     'nosotros.mvv.mission_body': 'Buscar a inovação e promover um novo modelo empresarial no setor de resíduos sólidos mediante a Gestão Racional e Manejo Sustentável dos Resíduos Sólidos, líquidos e Saneamento Ambiental a nível nacional.',
     'nosotros.mvv.vision_body': 'Ser uma empresa referência em gestão ambiental, sustentabilidade e economia circular no Peru, impulsionando empresas responsáveis e competitivas.',
@@ -2662,22 +2695,28 @@ const ui = {
     'americana.resumen.card3_desc': 'Resultados de laboratório que garantem a não periculosidade.',
 
     // ── Caracterización Hero ─────────────────────────────────────
-    'caracterizacion.hero.title': 'Caracterização de resíduos sólidos',
-    'caracterizacion.hero.subtitle': 'Reduzimos seu custo de disposição final entre 30% e 80% mediante reclassificação técnica com respaldo normativo.',
+    'caracterizacion.hero.eyebrow': 'Soluções de Engenharia Ambiental',
+    'caracterizacion.hero.title': 'Caracterização de',
+    'caracterizacion.hero.title_highlight': 'resíduos sólidos',
+    'caracterizacion.hero.subtitle': 'Identificamos e quantificamos os resíduos gerados pela sua empresa mediante avaliações em campo, amostragem e análises técnicas, proporcionando informação confiável para otimizar seu manejo, valorização e destinação final.',
     'caracterizacion.hero.cta': 'Quero minha caracterização',
     'caracterizacion.hero.badge': 'Respaldo Normativo',
-    'caracterizacion.hero.img_alt': 'Planta industrial com equipamento moderno de gestão de resíduos',
+    'caracterizacion.hero.img_alt': 'Equipe técnica da Azul Sostenible em campo',
+    'caracterizacion.hero.feature1': 'Informação confiável',
+    'caracterizacion.hero.feature2': 'Suporte técnico',
+    'caracterizacion.hero.feature3': 'Gestão eficiente',
+    'caracterizacion.hero.feature4': 'Conformidade normativa',
 
     // ── Caracterización Incluye ──────────────────────────────────
-    'caracterizacion.incluye.title': 'O que inclui?',
-    'caracterizacion.incluye.subtitle': 'Nosso processo de caracterização é rigoroso, repetível e orientado a resultados de auditoria.',
+    'caracterizacion.incluye.title': 'O que inclui o nosso serviço de caracterização?',
+    'caracterizacion.incluye.subtitle': 'Desenvolvemos estudos de caracterização mediante procedimentos técnicos de campo, análise de informação e elaboração de relatórios que permitem tomar decisões fundamentadas sobre a gestão de resíduos sólidos.',
 
     // ── Caracterización Proceso ──────────────────────────────────
     'caracterizacion.proceso.label': 'Diagnóstico Técnico',
     'caracterizacion.proceso.title': 'Em que consiste?',
-    'caracterizacion.proceso.body1': 'O diagnóstico que revela exatamente quais resíduos sua organização gera. Identificamos, medimos e classificamos seus resíduos para que você tome decisões baseadas em dados reais, não em estimativas.',
+    'caracterizacion.proceso.body1': 'Realizamos estudos técnicos para identificar, quantificar e classificar os resíduos sólidos gerados pela sua organização, determinando sua composição, características e potencial de valorização, com informação verificável para otimizar sua gestão e reduzir custos operativos.',
     'caracterizacion.proceso.quote': 'O QUE NÃO SE MEDE, NÃO SE GERENCIA.',
-    'caracterizacion.proceso.body2': 'Fornecemos a informação completa e precisa que sua operação precisa para uma transição efetiva rumo à economia circular.',
+    'caracterizacion.proceso.body2': 'Proporcionamos informação técnica confiável para melhorar a segregação, identificar oportunidades de valorização, otimizar os custos de manejo e fortalecer o cumprimento da legislação ambiental vigente.',
     'caracterizacion.proceso.img_alt': 'Engenheira ambiental realizando diagnóstico técnico com tablet industrial',
 
     'caracterizacion.cierre.title': 'CONHECER SEUS RESÍDUOS É O PRIMEIRO PASSO PARA REDUZIR CUSTOS, MELHORAR SUA OPERAÇÃO E AVANÇAR RUMO À SUSTENTABILIDADE.',
@@ -2787,7 +2826,7 @@ const ui = {
 
     // ── Reclasificación Proceso ──────────────────────────────────
     'reclasificacion.proceso.title': 'A reclassificação transforma seus resíduos perigosos em economia',
-    'reclasificacion.proceso.body': 'Analisamos seus resíduos, verificamos sua verdadeira categoria e preparamos todo o suporte técnico para atualizar sua classificação oficial junto ao MINAM.',
+    'reclasificacion.proceso.body': 'Analisamos e avaliamos resíduos gerenciados como perigosos mediante ensaios de laboratório e estudos técnicos, para sustentar sua reclassificação como não perigosos perante o MINAM e reduzir os custos da sua gestão.',
     'reclasificacion.proceso.quote': 'Menos periculosidade = Menos custos = Mais valor para sua empresa.',
     'reclasificacion.proceso.cta': 'Mais Informações',
     'reclasificacion.proceso.img_alt': 'Processo de certificação e auditoria ambiental',

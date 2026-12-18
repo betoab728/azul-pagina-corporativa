@@ -1,0 +1,22 @@
+---
+import { getLang, getAlternates, getBasePath } from '../i18n/utils'
+import PageLayout from '../layouts/PageLayout.astro'
+import InfraestructuraHeroSection from '../sections/InfraestructuraHeroSection.astro'
+import InfraestructuraDetalleSection from '../sections/InfraestructuraDetalleSection.astro'
+import InfraestructuraRespaldoSection from '../sections/InfraestructuraRespaldoSection.astro'
+import InfraestructuraCtaSection from '../sections/InfraestructuraCtaSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Infraestructura | Azul Sostenible"
+  description="Nuestra infraestructura ambiental en Piura: planta autorizada para el tratamiento y disposición final de residuos peligrosos, no peligrosos y biocontaminados."
+>
+  <InfraestructuraHeroSection lang={lang} />
+  <InfraestructuraDetalleSection lang={lang} />
+  <InfraestructuraRespaldoSection lang={lang} />
+  <InfraestructuraCtaSection lang={lang} />
+</PageLayout>

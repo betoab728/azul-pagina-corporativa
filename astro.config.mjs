@@ -9,6 +9,12 @@ export default defineConfig({
 
   adapter: vercel(),
 
+  redirects: {
+    '/sectores': '/',
+    '/en/sectores': '/en/',
+    '/pt/sectores': '/pt/',
+  },
+
   vite: {
     plugins: [tailwindcss()],
   },

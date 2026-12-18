@@ -367,3 +367,24 @@ const iconBg = iconColor === 'primary' ? 'bg-primary/10 text-primary' : 'bg-seco
 **Archivos modificados:** `src/data/navigation.ts`, `src/components/navigation/Header.astro`
 
 **Validación:** `npm run build` → 63 páginas, 0 errores.
+
+---
+
+## DD-027 — Cambios de la página web (PDF "CAMBIOS DE LA PAGINA WEB") (2026-12-18)
+
+**Contexto:** El cliente entregó un PDF con 12 sprints de cambios (páginas 7–38) y un set de imágenes en `D:\Descargas\azul` (algunas embebidas en el PDF). Ejecutados todos los sprints según `docs/plan-cambios-web.md`.
+
+**Decisiones principales:**
+
+1. **Nuevas páginas de servicio** (`/servicios/logistica-verde`, `/servicios/saneamiento-ambiental`, `/servicios/consultoria-ambiental`, `/servicios/disposicion-final`, `/servicios/tratamiento-biocontaminados`) y páginas (`/infraestructura`, `/inversionistas`). Contenido en archivos `src/data/*.ts` con patrón locale-keyed (`getX(locale)` con fallback a ES) y secciones propias `src/sections/*`.
+2. **Navegación:** dropdown Servicios actualizado (se quitaron Reducción del OPEX y Almacenes Inteligentes; se agregaron los 5 servicios nuevos); ítems Infraestructura e Inversionistas; Sectores eliminado del menú, con redirects 301 de `/sectores` (ES/EN/PT) a la home en `astro.config.mjs`.
+3. **Nosotros:** hero y about reestructurados (texto + carrusel), 7 tarjetas de servicios con imagen, 6.º valor y 10 preguntas FAQ nuevas.
+4. **Reclasificación / Caracterización:** cambios de imagen, textos, carruseles, resoluciones y guías completas.
+5. **Acreditaciones:** tarjeta "Operaciones Autorizadas e Infraestructura Especializada" con enlace de registro autoritativo a Google Drive.
+6. **Imágenes:** extraídas del PDF las que no estaban en la carpeta de assets; convertidas a JPG (calidad 82, máx. 1600px) en `public/web` y `public/servicios-carousel` reduciendo ~45 MB → ~8 MB. Mapeo en `docs/asset-map-web.md`.
+7. **i18n:** réplicas EN/PT de las 7 páginas nuevas (14 archivos) con `lang`, `alternates` y `getBasePath`; traducciones EN/PT de los nuevos datos, FAQ y resoluciones.
+
+**Archivos nuevos:** 7 páginas ES + 14 páginas EN/PT, ~35 secciones nuevas (`LogisticaVerde*`, `Saneamiento*`, `Consultoria*`, `DisposicionFinal*`, `Biocontaminados*`, `Infraestructura*`, `Inversionistas*`, `BiocontaminadosCierreSection`), 7 archivos de datos nuevos, imágenes en `public/web` y `public/servicios-carousel`.
+**Archivos modificados:** `src/data/navigation.ts`, `astro.config.mjs`, `src/i18n/ui.ts`, `src/data/nosotros.ts`, `src/data/reclasificacion.ts`, secciones de Nosotros/Reclasificación/Caracterización/Acreditaciones y páginas índice de Servicios.
+
+**Validación:** `npm run build` (0 errores); verificado en `dist` las páginas ES/EN/PT, hreflang y referencias `.jpg`.

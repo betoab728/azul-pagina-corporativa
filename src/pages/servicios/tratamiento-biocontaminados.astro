@@ -1,0 +1,26 @@
+---
+import { getLang, getAlternates, getBasePath } from '../../i18n/utils'
+import PageLayout from '../../layouts/PageLayout.astro'
+import BiocontaminadosHeroSection from '../../sections/BiocontaminadosHeroSection.astro'
+import BiocontaminadosInfraestructuraSection from '../../sections/BiocontaminadosInfraestructuraSection.astro'
+import BiocontaminadosServicioSection from '../../sections/BiocontaminadosServicioSection.astro'
+import BiocontaminadosIncluyeSection from '../../sections/BiocontaminadosIncluyeSection.astro'
+import BiocontaminadosBeneficiosSection from '../../sections/BiocontaminadosBeneficiosSection.astro'
+import BiocontaminadosCierreSection from '../../sections/BiocontaminadosCierreSection.astro'
+const lang = getLang(Astro.currentLocale)
+const alternates = getAlternates(getBasePath(Astro.url.pathname))
+---
+
+<PageLayout
+  lang={lang}
+  alternates={alternates}
+  title="Tratamiento y Disposición Final de Residuos Biocontaminados | Azul Sostenible"
+  description="Tratamiento y disposición final de residuos biocontaminados con tecnología especializada, procesos controlados y cumplimiento de la normativa ambiental y sanitaria."
+>
+  <BiocontaminadosHeroSection lang={lang} />
+  <BiocontaminadosInfraestructuraSection lang={lang} />
+  <BiocontaminadosServicioSection lang={lang} />
+  <BiocontaminadosIncluyeSection lang={lang} />
+  <BiocontaminadosBeneficiosSection lang={lang} />
+  <BiocontaminadosCierreSection lang={lang} />
+</PageLayout>
