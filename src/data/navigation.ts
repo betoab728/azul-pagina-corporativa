@@ -21,7 +21,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
       label: 'Servicios',
       href: '#servicios',
       dropdown: [
-        { label: 'Tarifa Plana Ambiental', href: '/servicios/tarifa-plana' },
         { label: 'Reclasificación de Residuos Peligrosos', href: '/servicios/reclasificacion-de-residuos' },
         { label: 'Caracterización de Residuos Sólidos', href: '/servicios/caracterizacion-de-residuos' },
         { label: 'Disposición final de residuos peligrosos y no peligrosos', href: '/servicios/disposicion-final' },
@@ -44,7 +43,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
     },
     { label: 'Contacto', href: '/contacto' },
     { label: 'Inversionistas', href: '/inversionistas' },
-    { label: 'Blog', href: '/blog' },
   ],
   en: [
     { key: 'home', label: 'Home', href: '/en/' },
@@ -54,7 +52,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
       label: 'Services',
       href: '#servicios',
       dropdown: [
-        { label: 'Environmental Flat Rate', href: '/en/servicios/tarifa-plana' },
         { label: 'Hazardous Waste Reclassification', href: '/en/servicios/reclasificacion-de-residuos' },
         { label: 'Solid Waste Characterization', href: '/en/servicios/caracterizacion-de-residuos' },
         { label: 'Final disposal of hazardous and non-hazardous waste', href: '/en/servicios/disposicion-final' },
@@ -77,7 +74,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
     },
     { label: 'Contact', href: '/en/contacto' },
     { label: 'Investors', href: '/en/inversionistas' },
-    { label: 'Blog', href: '/blog' },
   ],
   pt: [
     { key: 'home', label: 'Início', href: '/pt/' },
@@ -87,7 +83,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
       label: 'Serviços',
       href: '#servicios',
       dropdown: [
-        { label: 'Tarifa Plana Ambiental', href: '/pt/servicios/tarifa-plana' },
         { label: 'Reclassificação de Resíduos Perigosos', href: '/pt/servicios/reclasificacion-de-residuos' },
         { label: 'Caracterização de Resíduos Sólidos', href: '/pt/servicios/caracterizacion-de-residuos' },
         { label: 'Destinação final de resíduos perigosos e não perigosos', href: '/pt/servicios/disposicion-final' },
@@ -110,7 +105,6 @@ const mainNavByLocale: Record<SupportedLocale, NavItem[]> = {
     },
     { label: 'Contato', href: '/pt/contacto' },
     { label: 'Investidores', href: '/pt/inversionistas' },
-    { label: 'Blog', href: '/blog' },
   ],
 }
 

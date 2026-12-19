@@ -55,7 +55,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
   es: [
     {
       icon: 'local_shipping',
-      image: '/web/hero-truck.jpg',
+      image: '/web/camion-sin-difuminado.jpg',
       title: 'Logística verde de residuos',
       description: 'Recolección, transporte autorizado y trazabilidad de residuos peligrosos y no peligrosos.',
     },
@@ -67,7 +67,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
     },
     {
       icon: 'delete_sweep',
-      image: '/web/hero-planta-aerea.jpg',
+      image: '/web/panel-sin-difuminar.jpg',
       title: 'Disposición final de residuos',
       description: 'Infraestructura autorizada para la disposición final segura y ambientalmente responsable.',
     },
@@ -99,7 +99,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
   en: [
     {
       icon: 'local_shipping',
-      image: '/web/hero-truck.jpg',
+      image: '/web/camion-sin-difuminado.jpg',
       title: 'Green waste logistics',
       description: 'Collection, authorized transport and traceability of hazardous and non-hazardous waste.',
     },
@@ -111,7 +111,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
     },
     {
       icon: 'delete_sweep',
-      image: '/web/hero-planta-aerea.jpg',
+      image: '/web/panel-sin-difuminar.jpg',
       title: 'Final waste disposal',
       description: 'Authorized infrastructure for safe and environmentally responsible final disposal.',
     },
@@ -143,7 +143,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
   pt: [
     {
       icon: 'local_shipping',
-      image: '/web/hero-truck.jpg',
+      image: '/web/camion-sin-difuminado.jpg',
       title: 'Logística verde de resíduos',
       description: 'Coleta, transporte autorizado e rastreabilidade de resíduos perigosos e não perigosos.',
     },
@@ -155,7 +155,7 @@ const serviceCardsByLocale: Record<SupportedLocale, ServiceCard[]> = {
     },
     {
       icon: 'delete_sweep',
-      image: '/web/hero-planta-aerea.jpg',
+      image: '/web/panel-sin-difuminar.jpg',
       title: 'Destinação final de resíduos',
       description: 'Infraestrutura autorizada para a destinação final segura e ambientalmente responsável.',
     },
