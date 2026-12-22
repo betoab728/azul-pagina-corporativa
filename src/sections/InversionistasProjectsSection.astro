@@ -57,7 +57,12 @@ const c = getInversionistas(lang)
               </div>
             ))}
           </div>
-          <a href={project.ctaHref} class="inline-flex items-center gap-2 bg-secondary text-white font-bold px-6 py-3 rounded-full hover:bg-secondary/90 transition-all shadow-md active:scale-95 shrink-0">
+          <a
+            href={project.ctaHref}
+            target={project.ctaHref.startsWith('http') ? '_blank' : undefined}
+            rel={project.ctaHref.startsWith('http') ? 'noopener noreferrer' : undefined}
+            class="inline-flex items-center gap-2 bg-secondary text-white font-bold px-6 py-3 rounded-full hover:bg-secondary/90 transition-all shadow-md active:scale-95 shrink-0"
+          >
             {project.cta}
             <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
           </a>

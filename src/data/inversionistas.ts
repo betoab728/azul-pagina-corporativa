@@ -64,7 +64,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Aporte real a la economía circular en la región' },
         ],
         cta: 'Quiero invertir',
-        ctaHref: '/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
       {
         location: 'Bagua Grande – Amazonas',
@@ -100,7 +100,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Aporte a la salud pública y al ambiente' },
         ],
         cta: 'Quiero invertir',
-        ctaHref: '/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
     ],
     cta: {
@@ -143,7 +143,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Real contribution to the circular economy in the region' },
         ],
         cta: 'I want to invest',
-        ctaHref: '/en/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
       {
         location: 'Bagua Grande – Amazonas',
@@ -179,7 +179,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Contribution to public health and the environment' },
         ],
         cta: 'I want to invest',
-        ctaHref: '/en/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
     ],
     cta: {
@@ -222,7 +222,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Contribuição real para a economia circular na região' },
         ],
         cta: 'Quero investir',
-        ctaHref: '/pt/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
       {
         location: 'Bagua Grande – Amazonas',
@@ -258,7 +258,7 @@ const contentByLocale: Record<SupportedLocale, InversionistasContent | null> = {
           { icon: 'eco', label: 'Contribuição para a saúde pública e o meio ambiente' },
         ],
         cta: 'Quero investir',
-        ctaHref: '/pt/contacto',
+        ctaHref: 'https://wa.me/51936602578',
       },
     ],
     cta: {
