@@ -81,14 +81,23 @@ const alsoTrustedByLocale: Record<SupportedLocale, AlsoTrusted[]> = {
   es: [
     { name: 'UM. CARAHUACRA', slug: 'carahuacra' },
     { name: 'UM. SAN CRISTÓBAL', slug: 'cristobal' },
+    { name: 'UM. TICLIO' },
+    { name: 'UM. PARCOY' },
+    { name: 'UM. CERRO' },
   ],
   en: [
     { name: 'UM. CARAHUACRA', slug: 'carahuacra' },
     { name: 'UM. SAN CRISTÓBAL', slug: 'cristobal' },
+    { name: 'UM. TICLIO' },
+    { name: 'UM. PARCOY' },
+    { name: 'UM. CERRO' },
   ],
   pt: [
     { name: 'UM. CARAHUACRA', slug: 'carahuacra' },
     { name: 'UM. SAN CRISTÓBAL', slug: 'cristobal' },
+    { name: 'UM. TICLIO' },
+    { name: 'UM. PARCOY' },
+    { name: 'UM. CERRO' },
   ],
 }
 
