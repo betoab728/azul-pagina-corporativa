@@ -597,6 +597,8 @@ const ui = {
     'caracterizacion.caso_exito.label': 'CASO DE ÉXITO DESTACADO',
     'caracterizacion.caso_exito.company': 'UNIVERSIDAD CAYETANO HEREDIA',
     'caracterizacion.caso_exito.description': 'Optimización de gestión de residuos institucionales',
+    'caracterizacion.caso_exito.company_2': 'COMPAÑIA MINERA SOL DE LOS ANDES',
+    'caracterizacion.caso_exito.description_2': 'gestión de residuos sólidos',
     'caracterizacion.caso_exito.link': 'Ver más proyectos',
 
     'caracterizacion.beneficios.title': '¿Qué gana tu empresa?',
@@ -1788,6 +1790,8 @@ const ui = {
     'caracterizacion.caso_exito.label': 'FEATURED SUCCESS CASE',
     'caracterizacion.caso_exito.company': 'UNIVERSIDAD CAYETANO HEREDIA',
     'caracterizacion.caso_exito.description': 'Institutional waste management optimization',
+    'caracterizacion.caso_exito.company_2': 'COMPAÑIA MINERA SOL DE LOS ANDES',
+    'caracterizacion.caso_exito.description_2': 'solid waste management',
     'caracterizacion.caso_exito.link': 'See more projects',
 
     'caracterizacion.beneficios.title': 'What does your company gain?',
@@ -2741,6 +2745,8 @@ const ui = {
     'caracterizacion.caso_exito.label': 'CASO DE SUCESSO DESTACADO',
     'caracterizacion.caso_exito.company': 'UNIVERSIDAD CAYETANO HEREDIA',
     'caracterizacion.caso_exito.description': 'Otimização da gestão de resíduos institucionais',
+    'caracterizacion.caso_exito.company_2': 'COMPAÑIA MINERA SOL DE LOS ANDES',
+    'caracterizacion.caso_exito.description_2': 'gestão de resíduos sólidos',
     'caracterizacion.caso_exito.link': 'Ver mais projetos',
 
     'caracterizacion.beneficios.title': 'O que sua empresa ganha?',
